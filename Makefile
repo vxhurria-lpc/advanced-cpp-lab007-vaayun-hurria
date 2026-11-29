@@ -19,7 +19,8 @@ TEST_EXECUTABLE := $(BUILD_DIR)/test.out
 
 .PHONY: all clean run test
 
-all: $(EXECUTABLE)
+all: $(OBJ) $(TEST_OBJ)
+
 
 $(BUILD_DIR):
 	mkdir -p $(BUILD_DIR)
